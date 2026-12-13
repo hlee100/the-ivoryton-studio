@@ -42,6 +42,11 @@ html {
     background-color: var(--bg-canvas);
 }
 
+main section[id],
+footer[id] {
+    scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
 body {
     margin: 0;
     padding: 0;
